@@ -53,7 +53,7 @@
       "title": "Optimization",
       "path": "chapters/04-optimization",
       "track": "Foundations",
-      "status": "planned",
+      "status": "draft",
       "topics": [
         "Convexity",
         "Gradient methods",
