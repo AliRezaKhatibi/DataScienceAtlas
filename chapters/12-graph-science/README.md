@@ -1,6 +1,6 @@
 # 12 · Graph Theory & Graph Mining
 
-> **Track:** Models · **Status:** Planned — chapter outline, not a finished lesson.
+> **Track:** Models · **Status:** Draft — first tested lesson available; remaining topics planned.
 
 [Atlas home](../../README.md) · [Global roadmap](../../ROADMAP.md) · [Chapter standard](../../docs/chapter-standard.md)
 
@@ -14,6 +14,8 @@
 - [ ] Graph neural networks
 
 ## Chapter resources
+
+- [Weighted graph Laplacian and cut energy](theory/laplacian-cut-energy.md) — a derivation, eight-vertex example, visualization and tested code.
 
 | Resource | Purpose |
 |---|---|
