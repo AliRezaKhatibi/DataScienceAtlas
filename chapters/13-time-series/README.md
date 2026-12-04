@@ -16,6 +16,7 @@
 ## Chapter resources
 
 - [Walk-forward validation and temporal leakage](theory/walk-forward-validation.md) — reproducible split logic, timeline, and forecast baseline.
+- [Probabilistic forecast evaluation](theory/probabilistic-forecast-evaluation.md) — draft on pinball loss, interval coverage, and calibration; collaboration and review welcome.
 
 | Resource | Purpose |
 |---|---|
