@@ -1,6 +1,6 @@
 # 03 · Probability & Statistics
 
-> **Track:** Foundations · **Status:** Planned — chapter outline, not a finished lesson.
+> **Track:** Foundations · **Status:** Draft — first tested lesson available; remaining topics planned.
 
 [Atlas home](../../README.md) · [Global roadmap](../../ROADMAP.md) · [Chapter standard](../../docs/chapter-standard.md)
 
@@ -16,6 +16,8 @@
 - [ ] Regression inference
 
 ## Chapter resources
+
+- [Conditional probability and Bayes' theorem](theory/bayes-base-rates.md) — Bayesian reasoning, a frequency-tree example, a reproducible calculator and exercises.
 
 | Resource | Purpose |
 |---|---|

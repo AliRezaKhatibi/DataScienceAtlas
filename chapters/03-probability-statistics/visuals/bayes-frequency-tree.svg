@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title">
+  <title id="title">Bayes theorem frequency tree for 1000 parts</title>
+  <rect width="880" height="420" rx="18" fill="#112250"/>
+  <g font-family="Arial" fill="#F5F0E9"><text x="36" y="42" font-size="25" font-weight="bold">A FLAG IS NOT A DEFECT</text><text x="37" y="68" font-size="15" fill="#E0C58F">Trace the reference population through a binary classifier.</text></g>
+  <g stroke="#B6D7D3" stroke-width="2.5" fill="none"><path d="M195 212H230V133H270M230 212V298H270M450 133H485V102H530M485 133V164H530M450 298H485V267H530M485 298V329H530"/></g>
+  <g font-family="Arial" text-anchor="middle" fill="#F5F0E9"><rect x="35" y="184" width="160" height="56" rx="10" fill="#305070"/><text x="115" y="207" font-size="15">ALL PARTS</text><text x="115" y="228" font-size="22" font-weight="bold">1,000</text>
+  <rect x="270" y="104" width="180" height="58" rx="10" fill="#305070"/><text x="360" y="127" font-size="15">DEFECTIVE</text><text x="360" y="148" font-size="22" font-weight="bold">100</text>
+  <rect x="270" y="269" width="180" height="58" rx="10" fill="#305070"/><text x="360" y="292" font-size="15">SOUND</text><text x="360" y="314" font-size="22" font-weight="bold">900</text>
+  <rect x="530" y="79" width="135" height="46" rx="8" fill="#167D79"/><text x="597" y="108" font-size="17" font-weight="bold">90 flagged</text><rect x="530" y="141" width="135" height="46" rx="8" fill="#305070"/><text x="597" y="170" font-size="16">10 missed</text><rect x="530" y="244" width="135" height="46" rx="8" fill="#167D79"/><text x="597" y="273" font-size="17" font-weight="bold">45 flagged</text><rect x="530" y="306" width="135" height="46" rx="8" fill="#305070"/><text x="597" y="335" font-size="16">855 clear</text>
+  <rect x="697" y="140" width="153" height="150" rx="12" fill="#183E52" stroke="#E0C58F"/><text x="773" y="174" font-size="13" fill="#E0C58F">PRECISION</text><text x="773" y="211" font-size="21">90 / 135</text><text x="773" y="255" font-size="34" font-weight="bold" fill="#E0C58F">66.7%</text></g>
+  <text x="37" y="393" fill="#E0C58F" font-family="Arial" font-size="13" letter-spacing="3">XVARNA / DATA SCIENCE ATLAS</text>
+</svg>
