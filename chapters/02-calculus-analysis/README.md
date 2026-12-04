@@ -1,6 +1,6 @@
 # 02 · Calculus & Mathematical Analysis
 
-> **Track:** Foundations · **Status:** Planned — chapter outline, not a finished lesson.
+> **Track:** Foundations · **Status:** Draft — first tested lesson available; remaining topics planned.
 
 [Atlas home](../../README.md) · [Global roadmap](../../ROADMAP.md) · [Chapter standard](../../docs/chapter-standard.md)
 
@@ -14,6 +14,8 @@
 - [ ] Integration and convergence
 
 ## Chapter resources
+
+- [Taylor expansion and finite-difference derivatives](theory/taylor-finite-differences.md) — truncation error and floating-point limitations.
 
 | Resource | Purpose |
 |---|---|
