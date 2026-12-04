@@ -1,6 +1,6 @@
 # 04 · Optimization
 
-> **Track:** Foundations · **Status:** Planned — chapter outline, not a finished lesson.
+> **Track:** Foundations · **Status:** Draft — first tested lesson available; remaining topics planned.
 
 [Atlas home](../../README.md) · [Global roadmap](../../ROADMAP.md) · [Chapter standard](../../docs/chapter-standard.md)
 
@@ -14,6 +14,8 @@
 - [ ] Multi-objective optimization
 
 ## Chapter resources
+
+- [Quadratic gradient descent and step-size stability](theory/quadratic-gradient-descent.md) — convergence derivation, exact numerical example and reference implementation.
 
 | Resource | Purpose |
 |---|---|
