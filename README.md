@@ -26,7 +26,7 @@ Data Science Atlas connects mathematical reasoning, visual intuition, practical 
 
 | ID | Chapter | Learning track | Content status |
 |:--:|:--|:--|:--|
-| 01 | [Linear Algebra](chapters/01-linear-algebra/README.md) | Foundations | Planned |
+| 01 | [Linear Algebra](chapters/01-linear-algebra/README.md) | Foundations | Draft |
 | 02 | [Calculus & Mathematical Analysis](chapters/02-calculus-analysis/README.md) | Foundations | Planned |
 | 03 | [Probability & Statistics](chapters/03-probability-statistics/README.md) | Foundations | Planned |
 | 04 | [Optimization](chapters/04-optimization/README.md) | Foundations | Planned |
