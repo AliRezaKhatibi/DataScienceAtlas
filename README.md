@@ -34,7 +34,7 @@ Data Science Atlas connects mathematical reasoning, visual intuition, practical 
 | 06 | [Data Engineering](chapters/06-data-engineering/README.md) | Data | Planned |
 | 07 | [Exploratory Data Analysis](chapters/07-exploratory-data-analysis/README.md) | Data | Planned |
 | 08 | [Data Visualization](chapters/08-data-visualization/README.md) | Data | Planned |
-| 09 | [Machine Learning](chapters/09-machine-learning/README.md) | Models | Planned |
+| 09 | [Machine Learning](chapters/09-machine-learning/README.md) | Models | Draft |
 | 10 | [Deep Learning](chapters/10-deep-learning/README.md) | Models | Planned |
 | 11 | [Data Mining](chapters/11-data-mining/README.md) | Models | Planned |
 | 12 | [Graph Theory & Graph Mining](chapters/12-graph-science/README.md) | Models | Planned |
@@ -82,7 +82,7 @@ Data Science Atlas connects mathematical reasoning, visual intuition, practical 
 
 ## Development status
 
-This repository is in the **foundation stage**. All 23 chapter outlines and resource directories exist; lessons, experiments and educational visualizations are planned. Follow the [roadmap](ROADMAP.md) for milestones and the [contribution guide](CONTRIBUTING.md) to participate.
+This repository is in the **foundation stage**. All 23 chapter outlines and resource directories exist. The first tested clustering lesson is available: [population-weighted Ward linkage](chapters/09-machine-learning/theory/weighted-ward.md). Follow the [roadmap](ROADMAP.md) for milestones and the [contribution guide](CONTRIBUTING.md) to participate.
 
 ## Credits and licensing
 

@@ -1,6 +1,6 @@
 # 09 · Machine Learning
 
-> **Track:** Models · **Status:** Planned — chapter outline, not a finished lesson.
+> **Track:** Models · **Status:** Draft — first tested lesson available; remaining topics planned.
 
 [Atlas home](../../README.md) · [Global roadmap](../../ROADMAP.md) · [Chapter standard](../../docs/chapter-standard.md)
 
@@ -16,6 +16,10 @@
 - [ ] Evaluation
 
 ## Chapter resources
+
+### First lesson: clustering
+
+- [Two-stage clustering with population-weighted Ward linkage](theory/weighted-ward.md) — derivation, counterexample, original illustration, runnable reference implementation and worked exercises.
 
 | Resource | Purpose |
 |---|---|

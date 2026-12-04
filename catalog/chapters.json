@@ -130,7 +130,7 @@
       "title": "Machine Learning",
       "path": "chapters/09-machine-learning",
       "track": "Models",
-      "status": "planned",
+      "status": "draft",
       "topics": [
         "Supervised learning",
         "Regression",

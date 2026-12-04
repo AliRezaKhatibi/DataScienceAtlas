@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="title">
+  <title id="title">Unweighted versus population-weighted Ward merge</title>
+  <rect width="900" height="320" rx="18" fill="#112250"/>
+  <g font-family="Arial,sans-serif">
+    <text x="40" y="42" font-size="24" font-weight="bold" fill="#F5F0E9">Which microclusters should merge?</text>
+    <path d="M65 165H835" stroke="#A5CBD0" stroke-width="2"/>
+    <g fill="#E0C58F" stroke="#F5F0E9" stroke-width="2">
+      <circle cx="100" cy="165" r="34"/><circle cx="335" cy="165" r="34"/><circle cx="805" cy="165" r="7"/>
+    </g>
+    <g text-anchor="middle" fill="#F5F0E9" font-size="16">
+      <text x="100" y="220">A: μ=0, n=100</text><text x="335" y="220">B: μ=1, n=100</text><text x="805" y="220">C: μ=3, n=1</text>
+    </g>
+    <path d="M100 121V97H335V121" fill="none" stroke="#F5F0E9" stroke-width="3"/>
+    <text x="217" y="87" text-anchor="middle" fill="#F5F0E9" font-size="15">Unweighted: A+B</text>
+    <path d="M335 231V255H805V231" fill="none" stroke="#41C6BA" stroke-width="4"/>
+    <text x="570" y="278" text-anchor="middle" fill="#41C6BA" font-size="17" font-weight="bold">Population-weighted: B+C</text>
+    <text x="40" y="307" fill="#E0C58F" font-size="12">XVARNA  /  DATA SCIENCE ATLAS</text>
+  </g>
+</svg>
