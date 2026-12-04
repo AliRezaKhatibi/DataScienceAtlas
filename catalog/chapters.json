@@ -194,7 +194,7 @@
       "title": "Time Series",
       "path": "chapters/13-time-series",
       "track": "Applications",
-      "status": "planned",
+      "status": "draft",
       "topics": [
         "Time-indexed data",
         "Stationarity",

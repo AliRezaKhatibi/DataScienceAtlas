@@ -38,7 +38,7 @@ Data Science Atlas connects mathematical reasoning, visual intuition, practical 
 | 10 | [Deep Learning](chapters/10-deep-learning/README.md) | Models | Planned |
 | 11 | [Data Mining](chapters/11-data-mining/README.md) | Models | Planned |
 | 12 | [Graph Theory & Graph Mining](chapters/12-graph-science/README.md) | Models | Draft |
-| 13 | [Time Series](chapters/13-time-series/README.md) | Applications | Planned |
+| 13 | [Time Series](chapters/13-time-series/README.md) | Applications | Draft |
 | 14 | [Natural Language Processing](chapters/14-natural-language-processing/README.md) | Applications | Planned |
 | 15 | [Computer Vision](chapters/15-computer-vision/README.md) | Applications | Planned |
 | 16 | [Generative AI](chapters/16-generative-ai/README.md) | Applications | Planned |
