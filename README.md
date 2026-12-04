@@ -30,7 +30,7 @@ Data Science Atlas connects mathematical reasoning, visual intuition, practical 
 | 02 | [Calculus & Mathematical Analysis](chapters/02-calculus-analysis/README.md) | Foundations | Planned |
 | 03 | [Probability & Statistics](chapters/03-probability-statistics/README.md) | Foundations | Draft |
 | 04 | [Optimization](chapters/04-optimization/README.md) | Foundations | Draft |
-| 05 | [Numerical Analysis](chapters/05-numerical-analysis/README.md) | Foundations | Planned |
+| 05 | [Numerical Analysis](chapters/05-numerical-analysis/README.md) | Foundations | Draft |
 | 06 | [Data Engineering](chapters/06-data-engineering/README.md) | Data | Planned |
 | 07 | [Exploratory Data Analysis](chapters/07-exploratory-data-analysis/README.md) | Data | Planned |
 | 08 | [Data Visualization](chapters/08-data-visualization/README.md) | Data | Planned |

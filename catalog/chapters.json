@@ -68,7 +68,7 @@
       "title": "Numerical Analysis",
       "path": "chapters/05-numerical-analysis",
       "track": "Foundations",
-      "status": "planned",
+      "status": "draft",
       "topics": [
         "Floating-point arithmetic",
         "Conditioning",

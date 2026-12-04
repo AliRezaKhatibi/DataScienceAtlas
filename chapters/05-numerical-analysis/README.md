@@ -1,6 +1,6 @@
 # 05 · Numerical Analysis
 
-> **Track:** Foundations · **Status:** Planned — chapter outline, not a finished lesson.
+> **Track:** Foundations · **Status:** Draft — first tested lesson available; remaining topics planned.
 
 [Atlas home](../../README.md) · [Global roadmap](../../ROADMAP.md) · [Chapter standard](../../docs/chapter-standard.md)
 
@@ -15,6 +15,8 @@
 - [ ] Stability
 
 ## Chapter resources
+
+- [Certified root bracketing with bisection](theory/bisection.md) — error bounds, worked iterations and robust reference code.
 
 | Resource | Purpose |
 |---|---|
