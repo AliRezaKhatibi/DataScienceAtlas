@@ -179,7 +179,7 @@
       "title": "Graph Theory & Graph Mining",
       "path": "chapters/12-graph-science",
       "track": "Models",
-      "status": "planned",
+      "status": "draft",
       "topics": [
         "Graph fundamentals",
         "Connectivity",
