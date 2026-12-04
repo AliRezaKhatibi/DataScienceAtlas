@@ -1,6 +1,6 @@
 # 13 · Time Series
 
-> **Track:** Applications · **Status:** Planned — chapter outline, not a finished lesson.
+> **Track:** Applications · **Status:** Draft — first tested lesson available; remaining topics planned.
 
 [Atlas home](../../README.md) · [Global roadmap](../../ROADMAP.md) · [Chapter standard](../../docs/chapter-standard.md)
 
@@ -14,6 +14,8 @@
 - [ ] Sequence models
 
 ## Chapter resources
+
+- [Walk-forward validation and temporal leakage](theory/walk-forward-validation.md) — reproducible split logic, timeline, and forecast baseline.
 
 | Resource | Purpose |
 |---|---|
