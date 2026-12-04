@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite Data Science Atlas and the individual sources used."
+title: "Data Science Atlas"
+type: software
+authors:
+  - family-names: Khatibi
+    given-names: Alireza
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/AliRezaKhatibi/DataScienceAtlas"

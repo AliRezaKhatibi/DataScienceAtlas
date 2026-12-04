@@ -1,0 +1,15 @@
+name: Propose a topic
+description: Request an encyclopedia entry or illustration
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter and topic
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Suggested learning objectives and references
+    validations:
+      required: true

@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "chapters": [
+    {
+      "id": "01",
+      "title": "Linear Algebra",
+      "path": "chapters/01-linear-algebra",
+      "track": "Foundations",
+      "status": "planned",
+      "topics": [
+        "Vectors and norms",
+        "Matrix algebra",
+        "Linear maps and subspaces",
+        "Eigenvalues and eigenvectors",
+        "SVD and matrix decompositions",
+        "Geometry of data"
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Calculus & Mathematical Analysis",
+      "path": "chapters/02-calculus-analysis",
+      "track": "Foundations",
+      "status": "planned",
+      "topics": [
+        "Limits and continuity",
+        "Differentiation",
+        "Multivariate calculus",
+        "Gradients and Jacobians",
+        "Taylor expansions",
+        "Integration and convergence"
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Probability & Statistics",
+      "path": "chapters/03-probability-statistics",
+      "track": "Foundations",
+      "status": "planned",
+      "topics": [
+        "Probability axioms",
+        "Random variables",
+        "Distributions",
+        "Sampling",
+        "Estimation",
+        "Hypothesis testing",
+        "Confidence intervals",
+        "Regression inference"
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Optimization",
+      "path": "chapters/04-optimization",
+      "track": "Foundations",
+      "status": "planned",
+      "topics": [
+        "Convexity",
+        "Gradient methods",
+        "Constrained optimization",
+        "Stochastic optimization",
+        "Second-order methods",
+        "Multi-objective optimization"
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Numerical Analysis",
+      "path": "chapters/05-numerical-analysis",
+      "track": "Foundations",
+      "status": "planned",
+      "topics": [
+        "Floating-point arithmetic",
+        "Conditioning",
+        "Root finding",
+        "Numerical integration",
+        "Interpolation",
+        "Numerical linear algebra",
+        "Stability"
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Data Engineering",
+      "path": "chapters/06-data-engineering",
+      "track": "Data",
+      "status": "planned",
+      "topics": [
+        "Data formats",
+        "SQL",
+        "Acquisition",
+        "Cleaning",
+        "Data pipelines",
+        "Data quality",
+        "Reproducible datasets"
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Exploratory Data Analysis",
+      "path": "chapters/07-exploratory-data-analysis",
+      "track": "Data",
+      "status": "planned",
+      "topics": [
+        "Summary statistics",
+        "Missing data",
+        "Outliers",
+        "Correlation",
+        "Distribution diagnostics",
+        "Exploratory workflows"
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Data Visualization",
+      "path": "chapters/08-data-visualization",
+      "track": "Data",
+      "status": "planned",
+      "topics": [
+        "Visual encoding",
+        "Statistical graphics",
+        "Uncertainty visualization",
+        "Multivariate plots",
+        "Interactive dashboards",
+        "Accessibility"
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Machine Learning",
+      "path": "chapters/09-machine-learning",
+      "track": "Models",
+      "status": "planned",
+      "topics": [
+        "Supervised learning",
+        "Regression",
+        "Classification",
+        "Clustering",
+        "Dimensionality reduction",
+        "Ensembles",
+        "Model selection",
+        "Evaluation"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Deep Learning",
+      "path": "chapters/10-deep-learning",
+      "track": "Models",
+      "status": "planned",
+      "topics": [
+        "Neural networks",
+        "Backpropagation",
+        "Loss functions",
+        "Optimization",
+        "Regularization",
+        "CNNs",
+        "Attention",
+        "Transformers"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Data Mining",
+      "path": "chapters/11-data-mining",
+      "track": "Models",
+      "status": "planned",
+      "topics": [
+        "Association rules",
+        "Frequent patterns",
+        "Anomaly detection",
+        "Sequential mining",
+        "Pattern discovery",
+        "Scalable mining"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Graph Theory & Graph Mining",
+      "path": "chapters/12-graph-science",
+      "track": "Models",
+      "status": "planned",
+      "topics": [
+        "Graph fundamentals",
+        "Connectivity",
+        "Centrality",
+        "Community detection",
+        "Graph embeddings",
+        "Graph neural networks"
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Time Series",
+      "path": "chapters/13-time-series",
+      "track": "Applications",
+      "status": "planned",
+      "topics": [
+        "Time-indexed data",
+        "Stationarity",
+        "Decomposition",
+        "Forecasting",
+        "Temporal validation",
+        "Sequence models"
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Natural Language Processing",
+      "path": "chapters/14-natural-language-processing",
+      "track": "Applications",
+      "status": "planned",
+      "topics": [
+        "Text preprocessing",
+        "Tokenization",
+        "Representations",
+        "Language modeling",
+        "Transformers",
+        "Evaluation"
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Computer Vision",
+      "path": "chapters/15-computer-vision",
+      "track": "Applications",
+      "status": "planned",
+      "topics": [
+        "Image representations",
+        "Filtering",
+        "CNNs",
+        "Classification",
+        "Object detection",
+        "Segmentation",
+        "Tracking",
+        "Evaluation"
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Generative AI",
+      "path": "chapters/16-generative-ai",
+      "track": "Applications",
+      "status": "planned",
+      "topics": [
+        "Autoencoders",
+        "GANs",
+        "Diffusion",
+        "Autoregressive models",
+        "Generative evaluation",
+        "Responsible use"
+      ]
+    },
+    {
+      "id": "17",
+      "title": "Causal Inference",
+      "path": "chapters/17-causal-inference",
+      "track": "Research",
+      "status": "planned",
+      "topics": [
+        "Causal diagrams",
+        "Confounding",
+        "Identification",
+        "Randomized studies",
+        "Observational studies",
+        "Treatment effects"
+      ]
+    },
+    {
+      "id": "18",
+      "title": "Bayesian Modeling",
+      "path": "chapters/18-bayesian-modeling",
+      "track": "Research",
+      "status": "planned",
+      "topics": [
+        "Bayes theorem",
+        "Prior and posterior",
+        "Conjugacy",
+        "Bayesian inference",
+        "MCMC",
+        "Predictive checks"
+      ]
+    },
+    {
+      "id": "19",
+      "title": "Explainable AI",
+      "path": "chapters/19-explainable-ai",
+      "track": "Research",
+      "status": "planned",
+      "topics": [
+        "Global and local explanations",
+        "Feature importance",
+        "Attribution",
+        "Counterfactuals",
+        "Explanation limitations",
+        "Fairness"
+      ]
+    },
+    {
+      "id": "20",
+      "title": "Reinforcement Learning",
+      "path": "chapters/20-reinforcement-learning",
+      "track": "Models",
+      "status": "planned",
+      "topics": [
+        "Markov decision processes",
+        "Value functions",
+        "Dynamic programming",
+        "Monte Carlo",
+        "Temporal difference",
+        "Policy gradients"
+      ]
+    },
+    {
+      "id": "21",
+      "title": "MLOps & ML Engineering",
+      "path": "chapters/21-mlops",
+      "track": "Practice",
+      "status": "planned",
+      "topics": [
+        "Experiment tracking",
+        "Versioning",
+        "Testing",
+        "Model packaging",
+        "Monitoring",
+        "Drift",
+        "Reproducibility"
+      ]
+    },
+    {
+      "id": "22",
+      "title": "Real-world Case Studies",
+      "path": "chapters/22-case-studies",
+      "track": "Practice",
+      "status": "planned",
+      "topics": [
+        "Tabular prediction",
+        "Forecasting",
+        "Text analysis",
+        "Image analysis",
+        "Graph analysis",
+        "End-to-end reporting"
+      ]
+    },
+    {
+      "id": "23",
+      "title": "Scientific Research Methodology",
+      "path": "chapters/23-research-methodology",
+      "track": "Research",
+      "status": "planned",
+      "topics": [
+        "Research questions",
+        "Literature review",
+        "Experimental design",
+        "Baselines",
+        "Ablation studies",
+        "Statistical comparison",
+        "Reporting and reproducibility"
+      ]
+    }
+  ]
+}
