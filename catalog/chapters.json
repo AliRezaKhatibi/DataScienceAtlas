@@ -6,7 +6,7 @@
       "title": "Linear Algebra",
       "path": "chapters/01-linear-algebra",
       "track": "Foundations",
-      "status": "planned",
+      "status": "draft",
       "topics": [
         "Vectors and norms",
         "Matrix algebra",

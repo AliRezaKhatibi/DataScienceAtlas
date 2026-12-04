@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="470" viewBox="0 0 830 470" role="img" aria-labelledby="title">
+  <title id="title">Orthogonal projection and residual</title>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#E0C58F"/></marker><pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M52 0H0V52" fill="none" stroke="#A2C0CD" stroke-opacity=".16"/></pattern></defs>
+  <rect width="830" height="470" rx="18" fill="#112250"/><text x="34" y="42" fill="#F5F0E9" font-family="Arial" font-weight="bold" font-size="24">VECTOR GEOMETRY / ORTHOGONAL PROJECTION</text>
+  <rect x="80" y="64" width="375" height="350" fill="url(#grid)"/>
+  <path d="M105 375H440M105 375V80" stroke="#B5D9D5" stroke-width="2"/>
+  <g stroke-width="5" fill="none"><path d="M105 375L261 167" stroke="#E0C58F" marker-end="url(#arrow)"/><path d="M105 375H261" stroke="#41C6BA"/><path d="M261 375V167" stroke="#FFFFFF" stroke-dasharray="7 6"/></g>
+  <path d="M261 357H243V375" stroke="#F5F0E9" fill="none" stroke-width="2"/><circle cx="261" cy="167" r="5" fill="#E0C58F"/>
+  <g fill="#F5F0E9" font-family="Arial" font-size="17"><text x="80" y="397">0</text><text x="267" y="150">x = (3, 4)</text><text x="270" y="397">p = (3, 0)</text><text x="273" y="280">r = (0, 4)</text><text x="416" y="362">u</text></g>
+  <rect x="475" y="86" width="323" height="290" rx="12" fill="#183E52" stroke="#305070"/>
+  <g font-family="Arial" fill="#F5F0E9"><text x="500" y="128" font-size="21" font-weight="bold">Decomposition</text><text x="500" y="172" font-size="24" fill="#E0C58F">x = p + r</text><text x="500" y="218" font-size="21" fill="#41C6BA">p = projᵤ(x)</text><text x="500" y="261" font-size="20">r · u = 0</text><text x="500" y="309" font-size="17">Projection minimizes squared</text><text x="500" y="334" font-size="17">reconstruction error.</text></g>
+  <text x="34" y="444" fill="#E0C58F" font-family="Arial" font-size="13" letter-spacing="3">XVARNA / DATA SCIENCE ATLAS</text>
+</svg>

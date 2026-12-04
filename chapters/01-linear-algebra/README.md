@@ -1,6 +1,6 @@
 # 01 · Linear Algebra
 
-> **Track:** Foundations · **Status:** Planned — chapter outline, not a finished lesson.
+> **Track:** Foundations · **Status:** Draft — first tested lesson available; remaining topics planned.
 
 [Atlas home](../../README.md) · [Global roadmap](../../ROADMAP.md) · [Chapter standard](../../docs/chapter-standard.md)
 
@@ -14,6 +14,8 @@
 - [ ] Geometry of data
 
 ## Chapter resources
+
+- [Vectors, norms, dot products and orthogonal projection](theory/vectors-and-projections.md) — a geometric introduction with executable examples and exercises.
 
 | Resource | Purpose |
 |---|---|
