@@ -36,7 +36,7 @@
       "title": "Probability & Statistics",
       "path": "chapters/03-probability-statistics",
       "track": "Foundations",
-      "status": "planned",
+      "status": "draft",
       "topics": [
         "Probability axioms",
         "Random variables",
